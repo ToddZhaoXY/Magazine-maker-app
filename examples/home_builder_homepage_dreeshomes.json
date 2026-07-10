@@ -1,0 +1,1020 @@
+{
+  "anchor": {
+    "title": "Drees Homes: New Homes & Custom Home Builder",
+    "snippet": "Read Story YouTuber Lorena Rosales brings her eye for home design and dcor to her Drees home Mar 30, 2026 by Drees Homes",
+    "favicon": "https://thf.bing.com/th/id/ODF.ar1vaGHs4kY7rOfzSXBcrQ?w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2",
+    "url": "https://www.dreeshomes.com/",
+    "images": [
+      "https://www.bing.com/th/id/OIP.ZxoyfF9rnV6DXFNIxM2r2AHaJP?w=281&h=200&c=8&rs=1&o=6&pid=3.1&rm=2",
+      "https://www.bing.com/th/id/OIP.RfUmsRxZs-qx4QWq86p4jAHaKU?w=251&h=200&c=8&rs=1&o=6&pid=3.1&rm=2",
+      "https://thf.bing.com/th/id/ORES.5645cee4579ce4a31c8144fd42b7c523?w=320&h=320&p=0&o=6&pid=house",
+      "https://thf.bing.com/th/id/ORES.fd7d98e3c136c7d3c199e7774e70f623?w=320&h=320&p=0&o=6&pid=house",
+      "https://thf.bing.com/th/id/ORES.8889190a7e7708bfda7c225140128400?w=320&h=320&p=0&o=6&pid=house",
+      "https://thf.bing.com/th/id/ORES.75f89a5a0dc24b9f0b057d1500834ae6?w=320&h=320&p=0&o=6&pid=house"
+    ],
+    "deeplinks": [
+      {
+        "title": "Silverleaf",
+        "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-silverleaf/silverleaf/?mapState=false&view=floorplans&sort=Price-Asc"
+      },
+      {
+        "title": "The Colony",
+        "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/"
+      },
+      {
+        "title": "Provence - 60'",
+        "url": "https://www.dreeshomes.com/new-homes-austin/austin-tx/provence/provence-60/"
+      },
+      {
+        "title": "The Colony - 45'",
+        "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-45/?mapState=false&view=floorplans&sort=Price-Asc"
+      },
+      {
+        "title": "See more",
+        "url": "https://www.dreeshomes.com/new-homes-austin/promotions/seize-the-summer/"
+      }
+    ],
+    "buttons": [
+      {
+        "type": "more",
+        "label": "See more",
+        "url": "https://www.dreeshomes.com/new-homes-austin/promotions/seize-the-summer/"
+      },
+      {
+        "type": "call",
+        "label": "(859) 578-4200",
+        "url": "tel:8595784200"
+      }
+    ]
+  },
+  "accessory": {
+    "rank1": {
+      "block": "homes_for_sale",
+      "data": [
+        {
+          "_bucket": {
+            "listing_url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-50/124-silverbell-lane/"
+          }
+        },
+        {
+          "title": "Dakota C at Wolf Ranch West Bend - 60'",
+          "address": "3216 Lookout Mountain Road, Georgetown, TX 78628",
+          "price": "$939,900",
+          "beds": "5",
+          "baths": "5",
+          "sqft": "3,840",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/d41c9e22-4e27-413b-8131-205511cb75d4/WFR-0004-E6-DAKOTA-C-Exterior",
+            "https://assetcloud.dreeshomes.com/transform/abe78255-555a-4458-8aec-4ab4a749a1ca/WFR-0004-E6-DAKOTA-C-Home-office",
+            "https://assetcloud.dreeshomes.com/transform/0f8cc3d7-300d-4683-812c-e697f9847a96/WFR-0004-E6-DAKOTA-C-Family-room",
+            "https://assetcloud.dreeshomes.com/transform/a91eafe8-6254-4ccf-be18-d89f56fe6c10/WFR-0004-E6-DAKOTA-C-Family-room",
+            "https://assetcloud.dreeshomes.com/transform/a755b0f2-e725-463a-b726-9d66db084e42/WFR-0004-E6-DAKOTA-C-Family-room",
+            "https://assetcloud.dreeshomes.com/transform/335370a8-b532-436b-918c-a8723ea9b988/WFR-0004-E6-DAKOTA-C-Kitchen",
+            "https://assetcloud.dreeshomes.com/transform/3ee257e9-22e8-41a5-b63d-12fbfbc4cf7c/WFR-0004-E6-DAKOTA-C-Kitchen",
+            "https://assetcloud.dreeshomes.com/transform/f195561c-828b-4d2f-bf09-7061e6691aa3/WFR-0004-E6-DAKOTA-C-Dining-room",
+            "https://assetcloud.dreeshomes.com/transform/a44165a7-4cb9-46c0-a86c-98b297a1ff25/WFR-0004-E6-DAKOTA-C-Pantry",
+            "https://assetcloud.dreeshomes.com/transform/e08bf3a4-2ca9-4d44-8376-7b6cca510599/WFR-0004-E6-DAKOTA-C-Laundry-room",
+            "https://assetcloud.dreeshomes.com/transform/1132000c-c73b-41c8-abc7-698ff0079c64/WFR-0004-E6-DAKOTA-C-Family-Ready-Room",
+            "https://assetcloud.dreeshomes.com/transform/d967471d-d3c4-4378-8818-7a17dd72a7d6/WFR-0004-E6-DAKOTA-C-Loft",
+            "https://assetcloud.dreeshomes.com/transform/0f0ab367-b661-4022-8dfe-4a9da59b9c2b/WFR-0004-E6-DAKOTA-C-Media-room",
+            "https://assetcloud.dreeshomes.com/transform/e625af31-aa3b-4fcc-b2c9-38e6a8b5993c/WFR-0004-E6-DAKOTA-C-Primary-Suite",
+            "https://assetcloud.dreeshomes.com/transform/ff97321a-a3d3-491f-8898-cc0316c2f15a/WFR-0004-E6-DAKOTA-C-Primary-Bath",
+            "https://assetcloud.dreeshomes.com/transform/03546482-5665-4349-b765-2167c18d8618/WFR-0004-E6-DAKOTA-C-Primary-Bath",
+            "https://assetcloud.dreeshomes.com/transform/e015ffd2-c7a0-4a72-90ca-5a1a104c9b20/WFR-0004-E6-DAKOTA-C-Primary-Bath",
+            "https://assetcloud.dreeshomes.com/transform/fd4a15f5-7044-4318-8ddc-81cc918ce05e/WFR-0004-E6-DAKOTA-C-Primary-Closet",
+            "https://assetcloud.dreeshomes.com/transform/a82fef74-2e3e-4472-a6ff-e145a180ee20/WFR-0004-E6-DAKOTA-C-Bedroom-2",
+            "https://assetcloud.dreeshomes.com/transform/07ef0f1e-52f7-4a38-8ea1-8c0156f9e4ee/WFR-0004-E6-DAKOTA-C-Bathroom-2",
+            "https://assetcloud.dreeshomes.com/transform/34e0edbe-45ac-49e5-9c87-84bc783f81e1/Dakota-C-3216-Lookout-Mountain-Rd-jpg",
+            "https://assetcloud.dreeshomes.com/transform/9c7d41f3-241f-4b41-a6b1-bc29cd31b68a/Dakota-C-Living-jpg",
+            "https://assetcloud.dreeshomes.com/transform/8f7c9e01-d41a-4ea8-aa92-f70b79e7dfdb/Dakota-C-Kitchen-jpg"
+          ],
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/georgetown-tx/wolf-ranch/wolf-ranch/3216-lookout-mountain-road/",
+          "community_name": "Wolf Ranch West Bend - 60'",
+          "status": "Immediate Move-in",
+          "_ai_status": "Immediate Move-in",
+          "_first_seen": "2026-05-14",
+          "_last_seen_in_ai": "2026-05-14"
+        },
+        {
+          "title": "Dakota C at Parmer Ranch 60",
+          "address": "400 Buckaroo Drive, Georgetown, TX 78628",
+          "price": "$799,900",
+          "beds": "5",
+          "baths": "5",
+          "sqft": "3,835",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/bb9e86ab-0522-4ff1-bc86-b7e5b729061e/PMR6-0002-G-DAKOTA-C-Exterior",
+            "https://assetcloud.dreeshomes.com/transform/dc0d2d75-cffc-4246-bafe-50b12a6b5ce9/PMR6-0002-G-DAKOTA-C-Family-room",
+            "https://assetcloud.dreeshomes.com/transform/5f2d5127-f6e1-4289-bcdd-70695d587a6c/PMR6-0002-G-DAKOTA-C-Kitchen",
+            "https://assetcloud.dreeshomes.com/transform/61ca14b8-c1f9-4c66-a931-0ca963f7b37d/PMR6-0002-G-DAKOTA-C-Kitchen",
+            "https://assetcloud.dreeshomes.com/transform/f05d874e-a372-4aca-87fd-6a7a452748d4/PMR6-0002-G-DAKOTA-C-Dining-room",
+            "https://assetcloud.dreeshomes.com/transform/9ce35c87-e6d6-409e-90f3-30b5016add23/PMR6-0002-G-DAKOTA-C-Primary-suite",
+            "https://assetcloud.dreeshomes.com/transform/9a640051-59f0-4356-bab0-a2c2e2711b58/PMR6-0002-G-DAKOTA-C-Primary-bath",
+            "https://assetcloud.dreeshomes.com/transform/4a8ffdf7-33b2-4470-bf27-aeeb12781314/PMR6-0002-G-DAKOTA-C-Primary-bath",
+            "https://assetcloud.dreeshomes.com/transform/de6e8dfe-0daa-485d-a33f-9f5881a7073f/PMR6-0002-G-DAKOTA-C-Primary-bath",
+            "https://assetcloud.dreeshomes.com/transform/3bac919f-87b2-4c2b-a861-58cd325cc421/PMR6-0002-G-DAKOTA-C-Primary-closet",
+            "https://assetcloud.dreeshomes.com/transform/debea2d4-ff57-4902-a671-97b5272c2277/PMR6-0002-G-DAKOTA-C-Home-office",
+            "https://assetcloud.dreeshomes.com/transform/d153be0b-ac43-43d3-a6b6-91e6fcf3d434/PMR6-0002-G-DAKOTA-C-Bedroom-2",
+            "https://assetcloud.dreeshomes.com/transform/3fb6f6c6-f80e-4558-bba9-b52e08d9c35f/PMR6-0002-G-DAKOTA-C",
+            "https://assetcloud.dreeshomes.com/transform/775abed9-701a-4077-8597-f2e2542487f6/PMR6-0002-G-DAKOTA-C-Bedroom-3",
+            "https://assetcloud.dreeshomes.com/transform/db0d2376-4138-4188-83ba-7444ed99b0f6/PMR6-0002-G-DAKOTA-C-Bathroom-3",
+            "https://assetcloud.dreeshomes.com/transform/9405adca-c417-4cfb-bf1f-59a6ac3032ba/PMR6-0002-G-DAKOTA-C-Bedroom-4",
+            "https://assetcloud.dreeshomes.com/transform/25cf5e74-e57b-4aa5-8592-c46e6e250247/PMR6-0002-G-DAKOTA-C-Bathroom-4",
+            "https://assetcloud.dreeshomes.com/transform/074eb9f1-62b8-4ab2-b578-55a3bcce62ce/PMR6-0002-G-DAKOTA-C-Bedroom-5",
+            "https://assetcloud.dreeshomes.com/transform/b5303505-faca-47a6-b9a6-5253d8b92dbd/PMR6-0002-G-DAKOTA-C",
+            "https://assetcloud.dreeshomes.com/transform/32ea0b0b-3713-4e0c-89fa-ad3f8fe507af/PMR6-0002-G-DAKOTA-C-Outdoor-living-area",
+            "https://assetcloud.dreeshomes.com/transform/d9a1f2e1-4c4b-4b2a-89a3-5c8e31a1b1b1/Dakota-C-400-Buckaroo-Dr-jpg",
+            "https://assetcloud.dreeshomes.com/transform/0fa1e6f0-d4b1-4c4b-a7e1-88f6c31a7f05/Dakota-C-Kitchen-jpg",
+            "https://assetcloud.dreeshomes.com/transform/1c30b201-1b15-4ba2-b2c6-302efd8ea71a/Dakota-C-Living-jpg"
+          ],
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/georgetown-tx/comm-parmer-ranch/parmer-ranch-60/400-buckaroo-drive/",
+          "community_name": "Parmer Ranch 60",
+          "status": "Immediate Move-in",
+          "_ai_status": "Immediate Move-in",
+          "_first_seen": "2026-05-14",
+          "_last_seen_in_ai": "2026-05-14"
+        },
+        {
+          "title": "Deerfield II G at The Hollows Canyon - 60'",
+          "address": "6716 Liberty Grotto Court, Lago Vista, TX 78645",
+          "price": "$799,900",
+          "beds": "4",
+          "baths": "4.5",
+          "sqft": "3,537",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/ac83fdb0-95cd-4380-9d37-6f5183265bb5/HLWC-0092-00-Deerfield-II-G_exterior",
+            "https://assetcloud.dreeshomes.com/transform/ae8048ea-70ec-4fbc-9a69-9b30892768b4/HLWC-0092-00-Deerfield-II-G_family-room",
+            "https://assetcloud.dreeshomes.com/transform/74c6beb2-42c8-4c30-8367-55b3aef041fc/HLWC-0092-00-Deerfield-II-G_family-room",
+            "https://assetcloud.dreeshomes.com/transform/639130a3-b0d6-4cae-a841-5ecd251898b3/HLWC-0092-00-Deerfield-II-G_family-room",
+            "https://assetcloud.dreeshomes.com/transform/63c78dc6-7071-43e2-92a6-60e681deca05/HLWC-0092-00-Deerfield-II-G_family-room",
+            "https://assetcloud.dreeshomes.com/transform/627108f5-5a2a-4eaa-bb38-d0cd840e5414/HLWC-0092-00-Deerfield-II-G_kitchen",
+            "https://assetcloud.dreeshomes.com/transform/3330177a-d1c1-4c05-99fb-fd34cd072326/HLWC-0092-00-Deerfield-II-G_kitchen",
+            "https://assetcloud.dreeshomes.com/transform/9f997778-3582-4212-9cf5-ab8612277ccc/HLWC-0092-00-Deerfield-II-G_dining-room",
+            "https://assetcloud.dreeshomes.com/transform/520bafde-8c8a-4b58-870a-1470f3bb6f42/HLWC-0092-00-Deerfield-II-G_gameroom",
+            "https://assetcloud.dreeshomes.com/transform/8e1b423f-6ff1-4ab4-8c52-2467d13c2c11/HLWC-0092-00-Deerfield-II-G_gameroom",
+            "https://assetcloud.dreeshomes.com/transform/0ef7475e-e25b-4b6b-bd89-1b8efddf0921/HLWC-0092-00-Deerfield-II-G_media-room",
+            "https://assetcloud.dreeshomes.com/transform/c18ebca0-8217-4b79-9825-725d8d7416c1/HLWC-0092-00-Deerfield-II-G_primary-suite",
+            "https://assetcloud.dreeshomes.com/transform/ed9edf54-eed6-474d-90f7-365b8484af08/HLWC-0092-00-Deerfield-II-G_primary-bath",
+            "https://assetcloud.dreeshomes.com/transform/be11d01b-903c-44ba-9316-2f74ce75a865/HLWC-0092-00-Deerfield-II-G_primary-bath",
+            "https://assetcloud.dreeshomes.com/transform/b3f3ce49-8d09-4cb0-9359-b1efa185ecf1/HLWC-0092-00-Deerfield-II-G_primary-closet",
+            "https://assetcloud.dreeshomes.com/transform/9ec9a77b-4c15-4199-ac95-f1bee9affbfa/HLWC-0092-00-Deerfield-II-G_bedroom-2",
+            "https://assetcloud.dreeshomes.com/transform/e4bffeb1-6de7-4817-80e3-0f4475a1ffd3/HLWC-0092-00-Deerfield-II-G_Bathroom-2",
+            "https://assetcloud.dreeshomes.com/transform/d82b671a-3c06-418b-b7bf-029f6c3c2250/HLWC-0092-00-Deerfield-II-G_bedroom-3",
+            "https://assetcloud.dreeshomes.com/transform/c17dbf28-70b6-4de7-8813-40ea44a60291/HLWC-0092-00-Deerfield-II-G_Bathroom-3",
+            "https://assetcloud.dreeshomes.com/transform/d7c844b3-84c8-4f7c-b50f-f376b8013455/HLWC-0092-00-Deerfield-II-G_bedroom-4",
+            "https://assetcloud.dreeshomes.com/transform/a65df19a-9e11-4f01-8b01-a1e1df1e8a93/Deerfield-II-G-6716-Liberty-Grotto-Ct-jpg",
+            "https://assetcloud.dreeshomes.com/transform/f7b0e1b1-a201-4475-b8a9-459e74cbfad0/Deerfield-II-G-Kitchen-jpg",
+            "https://assetcloud.dreeshomes.com/transform/c65af5a0-9c10-4f51-87ab-8f9f8c6ebf20/Deerfield-II-G-Living-jpg"
+          ],
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/jonestown-tx/the-hollows/the-hollows-canyon-60/6716-liberty-grotto-court/",
+          "community_name": "The Hollows Canyon - 60'",
+          "status": "Immediate Move-in",
+          "_ai_status": "Immediate Move-in",
+          "_first_seen": "2026-05-14",
+          "_last_seen_in_ai": "2026-05-14"
+        },
+        {
+          "title": "Grantley II D",
+          "address": "2429 Lineage Lane, Leander, TX 78641",
+          "price": "$1,189,900",
+          "beds": "5",
+          "baths": "5.5",
+          "sqft": "4,982",
+          "garage": "4",
+          "community_name": "Hilltop Ranch",
+          "status": "Available (Immediate move-in)",
+          "_ai_status": "Available (Immediate Move-in)",
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/leander-tx/comm-hilltop-ranch/hilltop-ranch/2429-lineage-lane/",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/efd73d05-04d1-48ba-84b1-515e18d39e91/HTRH-0009-1-GRANTLEY-II-D-Exterior?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/c8954fde-36b0-45e4-a2f0-338659094c14/HTRH-0009-1-GRANTLEY-II-D-Exterior-rear?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/71ed13eb-d213-41b3-bc8f-79c24f1977e1/HTRH-0009-1-GRANTLEY-II-D-Home-office?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/340dd9d3-5aee-4e69-9824-b7e2ab5a776c/HTRH-0009-1-GRANTLEY-II-D-Family-room?width=1200",
+            "https://assetcloud.dreeshomes.com/transform/7b50480c-4cd7-4a98-a63d-231ca2506900/HTRH-0009-1-GRANTLEY-II-D-Kitchen?width=1200"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-11"
+        },
+        {
+          "title": "Sabine B",
+          "address": "227 Kingswood Drive, Bastrop, TX 78602",
+          "price": "$469,900",
+          "beds": "4",
+          "baths": "3",
+          "sqft": "2,498",
+          "garage": "2",
+          "community_name": "The Colony - 45'",
+          "status": "Available (Immediate move-in)",
+          "_ai_status": "Available (Immediate Move-in)",
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-45/227-kingswood-drive/",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/330f7dd7-ecc0-4b12-a73d-5439e191723c/TCLS-0003-B-227-Kingswood-Drive_Exterior_Edit",
+            "https://assetcloud.dreeshomes.com/transform/cf3285b1-0c88-4cd9-876e-be6468ac2d9d/Exterior-rear",
+            "https://assetcloud.dreeshomes.com/transform/dd1d9686-afe9-4337-ae24-b2b2ee20f0c5/Dining-room?width=1200",
+            "https://assetcloud.dreeshomes.com/transform/9317de09-6c94-4c12-8d9d-35cabe3fc930/Family-room?width=1200"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-11"
+        },
+        {
+          "title": "Braeswood B",
+          "address": "124 Silverbell Lane, Bastrop, TX 78602",
+          "price": "$449,900",
+          "beds": "3",
+          "baths": "2",
+          "sqft": "2,065",
+          "garage": "2",
+          "community_name": "The Colony - 50'",
+          "status": "Available (Immediate move-in)",
+          "_ai_status": "Available (Immediate Move-in)",
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-50/124-silverbell-lane/",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/b43bd463-1b8e-4be6-b063-d8b198c9997c/TCL5-0018-C-BRAESWOOD-B-Exterior",
+            "https://assetcloud.dreeshomes.com/transform/1a2134d1-f9c1-4acd-a8c6-9f535935ec28/TCL5-0018-C-BRAESWOOD-B-Exterior-rear",
+            "https://assetcloud.dreeshomes.com/transform/54565afd-f299-4595-9ef3-98e0d92c7fd3/TCL5-0018-C-BRAESWOOD-B-Home-office"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-15"
+        },
+        {
+          "title": "Elliot B at Lariat - 70'",
+          "address": "201 Shadow Drive, Liberty Hill, TX 78642",
+          "price": "$799,900",
+          "beds": "5",
+          "baths": "4.5",
+          "sqft": "3,841",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/3bac3498-b25c-4072-b2bd-20a5430e81e0/LAR7-0012-BG-Elliot-B-Exterior",
+            "https://www.dreeshomes.com/new-homes-austin/liberty-hill-tx/lariat/lariat-70/201-shadow-drive/",
+            "https://assetcloud.dreeshomes.com/transform/aa55cdd5-b1c9-4336-be9c-8a511cb824ef/LAR7-0012-BG-ELLIOT-B_foyer",
+            "https://assetcloud.dreeshomes.com/transform/97aeae90-bcf9-4f04-b3b3-b160c374562d/LAR7-0012-BG-ELLIOT-B_home-office",
+            "https://assetcloud.dreeshomes.com/transform/4d1af1ed-f168-44f7-98aa-85b797759039/LAR7-0012-BG-ELLIOT-B-_family-room",
+            "https://assetcloud.dreeshomes.com/transform/3ef59733-669f-4eb1-a44b-03da4184110b/LAR7-0012-BG-ELLIOT-B_family-room",
+            "https://assetcloud.dreeshomes.com/transform/44bff998-9ca3-464f-8e80-592fd44d258f/TALR-0002-26_Burkhart-B_Exterior-01",
+            "https://assetcloud.dreeshomes.com/transform/7835b852-05bb-490b-9e30-9aa9af4d6313/FELD-0001-00_Champ-B_family2"
+          ],
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/liberty-hill-tx/lariat/lariat-70/201-shadow-drive/",
+          "community_name": "",
+          "_first_seen": "2026-05-14"
+        },
+        {
+          "title": "Overlook A",
+          "address": "2117 Crimson Sunset Drive, Georgetown, TX 78628",
+          "price": "$949,900",
+          "beds": "4",
+          "baths": "4.5",
+          "sqft": "",
+          "garage": "3",
+          "community_name": "Wolf Ranch West Bend - 70'",
+          "status": "Available (Immediate move-in)",
+          "_ai_status": "Available (Immediate move-in)",
+          "listing_url": "https://www.dreeshomes.com/new-homes-austin/georgetown-tx/wolf-ranch/wolf-ranch-70/2117-crimson-sunset-drive/",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/40ec0202-3d04-4389-8ac1-b441e5391825/WFR7-0006-B6-OVERLOOK-A-Exterior",
+            "https://assetcloud.dreeshomes.com/transform/127a9131-6b38-4cee-ac98-53163903e026/WFR7-0006-B6-OVERLOOK-A-Exterior-rear",
+            "https://assetcloud.dreeshomes.com/transform/9e45a11f-50ce-43b8-b0cb-b46034ee1d21/WFR7-0006-B6-OVERLOOK-A-Family-room"
+          ],
+          "_last_seen_in_ai": "2026-06-17",
+          "_first_seen": "2026-06-15"
+        }
+      ]
+    },
+    "rank2": {
+      "block": "communities",
+      "data": [
+        {
+          "name": "Silverleaf",
+          "address": "Cedar Creek, TX 78612",
+          "price_range": "$649,900 - $802,900",
+          "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-silverleaf/silverleaf/?mapState=false&view=floorplans&sort=Price-Asc",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/f60a60d8-d726-4ac7-afdd-0e52f1241d63/FLK7-0004-1_Overlook-E_Exterior_01",
+            "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-silverleaf/silverleaf/?mapState=false&view=floorplans&sort=Price-Asc",
+            "https://assetcloud.dreeshomes.com/transform/04613c50-2806-4704-99ed-d1b67e055da7/FLK7-0004-1_Overlook-E_Dining_01",
+            "https://assetcloud.dreeshomes.com/transform/430cd906-4875-405c-bddd-2a5d678ac93b/FLK7-0004-1_Overlook-E_Kitchen_03",
+            "https://assetcloud.dreeshomes.com/transform/b1e9bf12-0b03-4bd6-9356-3a3d01275bab/FLK7-0004-1_Overlook-E_Primary-Bath_02",
+            "https://assetcloud.dreeshomes.com/transform/18189690-5034-4a65-ae84-c48b275bdff3/FLK7-0004-1_Overlook-E_Outdoor-Living_01",
+            "https://assetcloud.dreeshomes.com/transform/7c4a169b-8e10-410a-b33a-87431eef95fc/Silverleaf-jpg?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/07fb9c55-d6ce-4421-995c-9c98bc51b038/Silverleaf_Amenities-01-jpg",
+            "https://assetcloud.dreeshomes.com/transform/14fccb98-b8ce-412d-a2f0-e5a1b32f91a9/Silverleaf_Amenities-02-jpg",
+            "https://assetcloud.dreeshomes.com/transform/1ba8473f-b895-4eb2-9bfc-7405c2f90a90/lake3-jpg"
+          ],
+          "amenities": [
+            "Bike-and-Hike Trails",
+            "Cabanas and Tanning Decks",
+            "Walking Trails"
+          ],
+          "_first_seen": "2026-05-14",
+          "_last_seen_in_ai": "2026-06-22"
+        },
+        {
+          "name": "The Colony",
+          "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/",
+          "address": "Bastrop, TX 78602",
+          "price_range": "$439,900 - $629,900",
+          "beds": "",
+          "baths": "",
+          "sqft": "1,781 - 3,161 Sq. Ft",
+          "amenities": [
+            "Bike-and-Hike Trails",
+            "Close to Shopping and Restaurants",
+            "Community Park",
+            "Corner and Pocket Park(s)",
+            "Swimming Pool(s)",
+            "resort-style pool",
+            "fitness room",
+            "indoor event space",
+            "trails",
+            "disc golf",
+            "dog parks"
+          ],
+          "_ai_status": "",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/9c7fb555-d143-4a11-a83d-9d48b71afdc8/The-Colony-jpg?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/44f5fe91-d8a4-4a25-8ad7-63eb6a0a2df3/The-Colony_Amenities-01-jpg",
+            "https://assetcloud.dreeshomes.com/transform/90a3c200-a5af-4b8c-85a2-3f1df7ef96a0/The-Colony_Amenities-02-jpg",
+            "https://assetcloud.dreeshomes.com/transform/19d02f1c-6551-4aff-802b-4b44eaa9e639/The-Colony-Community-Photos?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/5b3d3322-3db1-490d-abaa-c9d3edafc3a6/The-Colony-Community-Photos?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/4a54841b-c8ff-4746-8234-935f5b7dbe9e/TCL5-0192-C_Westheimer-B_Exterior-03?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/ed44be27-381f-4b3a-8348-0fd3055b42dd/North-Ridge-Pointe-21-jpg?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/d99f8b0a-a08e-4573-9dcb-96629de89298/Lakehouse-Pool",
+            "https://assetcloud.dreeshomes.com/transform/9063a571-0860-4753-9c24-c45263aeac56/The-Colony-Community-Photos"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-05-14"
+        },
+        {
+          "name": "Provence - 60'",
+          "address": "Austin, TX 78738",
+          "price_range": "$769,900 - $958,900",
+          "url": "https://www.dreeshomes.com/new-homes-austin/austin-tx/provence/provence-60/",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/b319a05e-ea4b-4568-8297-96592db391b7/BRY-0056-A_Sumlin-A_Exterior-3-jpg",
+            "https://assetcloud.dreeshomes.com/transform/ceeafbad-1489-4f8c-bdbc-ded60d6a2354/HLWC-0039-00_Audrey-C_Exterior-01-jpg",
+            "https://assetcloud.dreeshomes.com/transform/be603f2c-c37e-49d9-8338-79ed8b719a52/HLWC-0039-00_Audrey-C_Kitchen-01-jpg",
+            "https://assetcloud.dreeshomes.com/transform/b4e88244-2e64-4533-b0fa-a07afc11567b/HLWC-0039-00_Audrey-C_Living-02-jpg",
+            "https://assetcloud.dreeshomes.com/transform/5eb7bc0a-a634-4b88-a65f-75d5e05e558c/HLWC-0039-00_Audrey-C_Master-Bedroom-jpg",
+            "https://assetcloud.dreeshomes.com/transform/c015b632-6831-41e3-b31c-a05e263ab2cf/Provence-60-jpg?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/2e5e1cda-fa01-4c12-a1f9-d5c2e3990eb8/Provence-60_Amenities-01-jpg",
+            "https://assetcloud.dreeshomes.com/transform/4b1b86d9-fdb7-4cdd-a6e5-4e0e5a6f2c38/Provence-60_Amenities-03-jpg",
+            "https://assetcloud.dreeshomes.com/transform/d47b53a0-c79c-437c-bed7-98c558236cc4/EVR6-0023-5M_Wagner-E_Family_Kitchen?io=transform:fill"
+          ],
+          "amenities": [
+            "Bike Trail(s)",
+            "Close to Shopping and Restaurants",
+            "Clubhouse",
+            "Community Amenity Center",
+            "Master Planned Community",
+            "Swimming Pool(s)"
+          ],
+          "_first_seen": "2026-05-14",
+          "_last_seen_in_ai": "2026-06-17"
+        },
+        {
+          "name": "The Colony - 45'",
+          "address": "150 Pinyon Pine Drive, Bastrop, TX 78602",
+          "price_range": "$439,900 - $519,900",
+          "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-45/?mapState=false&view=floorplans&sort=Price-Asc",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/87ee6425-7e48-4ec6-b20b-b2ca270c6c08/Rusk_A",
+            "https://assetcloud.dreeshomes.com/transform/6da39de2-c1d5-46fd-bbed-026dbe5dbbfb/Rusk_FamilyRoom_HOUS",
+            "https://assetcloud.dreeshomes.com/transform/6e813e3b-2340-4cda-b36b-288853276296/Rusk_Kitchen_HOUS",
+            "https://assetcloud.dreeshomes.com/transform/28ee5d6c-c36d-4075-9e2b-db4399b77514/Rusk_Dining_HOUS",
+            "https://assetcloud.dreeshomes.com/transform/218a632c-7959-4dcb-b86b-c647f2c164e7/Rusk_Dining2_HOUS"
+          ],
+          "_first_seen": "2026-05-14"
+        },
+        {
+          "name": "Caliterra",
+          "url": "https://www.dreeshomes.com/new-homes-austin/dripping-springs-tx/caliterra/",
+          "address": "Dripping Springs, TX 78620",
+          "price_range": "$800,000 - $1,599,900",
+          "beds": "",
+          "baths": "",
+          "sqft": "2,770 - 5,196 Sq. Ft",
+          "amenities": [
+            "Bike Trail(s)",
+            "Bike-and-Hike Trails",
+            "Dog Park",
+            "Fishing Pond(s)",
+            "Future 10-Acre Park with Bike Trails",
+            "Nature Trail(s)",
+            "On-site School",
+            "Outdoor-Adventure Park",
+            "Playground"
+          ],
+          "_ai_status": "",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/1d7c31e1-f663-453d-b047-6b6d137aebf0/CLTR-0017-K_Lynmar-II-B_Exterior-02_Edit?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/1662ea3a-16e1-49c9-808a-4f1684b0a479/Caliterra__0207-jpg",
+            "https://assetcloud.dreeshomes.com/transform/40dfd65a-7469-490d-8ba6-f8b81d062b44/Caliterra__0185-jpg",
+            "https://assetcloud.dreeshomes.com/transform/f087a9c4-6d47-4b47-a0c4-4501d0278c77/Amenities-2-jpg?io=transform:fill"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-11"
+        },
+        {
+          "name": "The Colony - 50'",
+          "address": "150 Pinyon Pine Drive, Bastrop, TX 78602",
+          "price_range": "$449,900 - $629,900",
+          "url": "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-50/?mapState=false&view=floorplans&sort=Price-Asc",
+          "image_url_list": [
+            "https://www.dreeshomes.com/new-homes-austin/bastrop/comm-colony/colony-50/?mapState=false&view=floorplans&sort=Price-Asc",
+            "https://assetcloud.dreeshomes.com/transform/1ebd1aab-eb2f-4a9a-86f9-9b52cb6a7465/Kirby-A",
+            "https://assetcloud.dreeshomes.com/transform/44bff998-9ca3-464f-8e80-592fd44d258f/TALR-0002-26_Burkhart-B_Exterior-01",
+            "https://assetcloud.dreeshomes.com/transform/7835b852-05bb-490b-9e30-9aa9af4d6313/FELD-0001-00_Champ-B_family2"
+          ],
+          "_first_seen": "2026-05-14"
+        },
+        {
+          "name": "Hilltop Ranch",
+          "url": "https://www.dreeshomes.com/new-homes-austin/leander-tx/comm-hilltop-ranch/hilltop-ranch/",
+          "address": "Leander, TX 78641",
+          "price_range": "$919,900 - $1,313,900",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "amenities": [
+            "One-Acre Home Sites"
+          ],
+          "_ai_status": "",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/e9a0544c-103b-44a1-a0fa-8b7d37971393/HTRH-0005-3_McKennan-B_Exterior?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/fdf43e3c-9424-4f6f-907d-da0e4d4dc2fd/HTRH-0005-3_McKennan-B_Exterior-12",
+            "https://assetcloud.dreeshomes.com/transform/dadc989b-08d9-480e-8c08-807524889773/HTRH-0005-3_McKennan-B_Kitchen-02"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-22"
+        },
+        {
+          "name": "Chelsea Commons",
+          "url": "https://www.dreeshomes.com/new-homes-dallas-ft-worth/allen-tx/comm-chelsea-commons/chelsea-commons/",
+          "address": "Allen, TX 75013",
+          "price_range": "$449,990 - $517,900",
+          "beds": "",
+          "baths": "",
+          "sqft": "1,727 - 1,986 Sq. Ft",
+          "amenities": [
+            "Bike Trail(s)",
+            "Bike-and-Hike Trails",
+            "Convenient to Expressways"
+          ],
+          "_ai_status": "",
+          "image_url": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/88da903c-2903-4ad2-a2ac-8211df817694/CHCT-0002-C1_Harlan-A_Exterior-02?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/0d34e610-c753-481a-ab19-05a0a3433bba/Larson_Loft-jpg?io=transform:fill",
+            "https://assetcloud.dreeshomes.com/transform/23c7cdd2-5248-4015-a33a-daf15ea910a7/CHCT-0002-C1_Harlan-A_Kitchen-05?io=transform:fill"
+          ],
+          "_last_seen_in_ai": "2026-05-14",
+          "_first_seen": "2026-05-14"
+        }
+      ]
+    },
+    "rank3": {
+      "block": "contact",
+      "data": [
+        {
+          "phone": "(859) 578-4200",
+          "email": null,
+          "corporate_office": "211 Grandview Drive Fort Mitchell, KY 41017",
+          "corporate_office_phone": "(859) 578-4200",
+          "places_address": "211 Grandview Drive Fort Mitchell, KY 41017",
+          "places_latitude": 39.611446,
+          "places_longitude": -86.17614
+        }
+      ]
+    },
+    "rank4": {
+      "block": "floor_plans",
+      "data": [
+        {
+          "_bucket": {
+            "listing_url": "https://www.dreeshomes.com/new-homes-raleigh/floorplans/"
+          }
+        },
+        {
+          "name": "Interactive Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "http://ifloorplans.dreeshomes.com/iFloorPlans/javax.faces.resource/ilpImage.png.xhtml?ln=images",
+            "https://i.pinimg.com/originals/bd/5e/fb/bd5efb9d5fa580b8e8e8ae639b6f8b10.png",
+            "https://trailmarkliving.com/wp-content/uploads/2024/03/drees-rosemary-floorplan-02.png",
+            "https://i.pinimg.com/originals/e4/c3/b3/e4c3b3d36a6cd73608fae7a1c11e559a.png",
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__HIGHLAND__FLOORPLAN__MAIN.png",
+            "http://floorplanfriday.com/wp-content/uploads/2017/12/Abbott-floor-plan-by-Drees-Homes-in-TImber-Creek-first-floor.jpg",
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__EASTGATE__FLOORPLAN__optional-bedroom_study.png",
+            "https://floorplanfriday.com/wp-content/uploads/2017/03/Carissa-fp.jpeg",
+            "https://i2.wp.com/trailmarkliving.com/wp-content/uploads/2020/07/DREES__DURBIN2__FLOORPLAN__MAIN__optiopnal-owners-suite.png",
+            "https://i.pinimg.com/originals/e7/fe/c9/e7fec999edb363f66fbfbd5ef8a4fe99.png",
+            "https://i.pinimg.com/474x/73/f0/e3/73f0e339045a300d8d651092c1640568.jpg",
+            "https://d2z3ixyvp0qk7k.cloudfront.net/builders/_imageBuilderSecondaryPhoto/Drees_FloorPlan-1.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/interactive/new-homes-nashville/dresden-floorplan",
+          "url": ""
+        },
+        {
+          "name": "Briargate II",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/b81eeb58-1189-49e5-920e-405d1dc19748/Briargate-B_TXD-jpg",
+            "https://meadlumber.com/wp-content/uploads/2023/09/Briargate-3D-Plan.png",
+            "https://cdn.houseplansandmore.com/p/016D/016D-0093/016D-0093-floor2-floorplan0-8.webp",
+            "https://i.pinimg.com/736x/16/db/62/16db62beb58e11fae39918fefbcffe93.jpg",
+            "https://public.dreesteam.com/docs/doc/658715?scale=original&time=Thu Jan 25 01:17:06 EST 2024",
+            "https://images.homesbymarco.com/pics/models/4/2117/medium/marion_model_in_briargate_874218968.jpg",
+            "https://ayq.yoh.mybluehost.me/wp-content/uploads/2024/01/Drees-Homes-65Brynlee-II-1F-Floor-plan.jpg",
+            "https://nhs-dynamic-secure.akamaized.net/Images/Homes/Drees/93264947-250424.jpg",
+            "https://dreesbuilthomes.com/wp-content/uploads/2019/02/Galloway4bdrm2Flr-600x464.jpg",
+            "https://i.pinimg.com/originals/29/d9/11/29d9114933e2a6c980f540cfba2c7ea2.png",
+            "https://assetcloud.dreeshomes.com/transform/c4121f53-c920-48af-9f30-2f35abc682de/Briargate-C_TXD-jpg?width=1200",
+            "https://www.briarhomes.com/wp-content/uploads/2020/09/plans-600x467.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/interactive/new-homes-houston/briargate-ii-floorplan",
+          "url": ""
+        },
+        {
+          "name": "Lorenzo III",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/fdc2effc-90cc-42cb-9e6f-fb85cae0cb45/Lorenzo-III-A-jpg",
+            "https://www.canyonfallstx.com/media/6063919/cf_drees_lorenzo_580x1080b.jpg",
+            "https://i.pinimg.com/236x/e7/fe/c9/e7fec999edb363f66fbfbd5ef8a4fe99.jpg",
+            "https://i.pinimg.com/originals/5c/f7/fb/5cf7fb8884b06432a1f48140e49405f0.gif",
+            "https://assetcloud.dreeshomes.com/transform/48869cb8-da82-42ad-a78b-8059a8902da7/Lorenzo-III-C_TXD-jpg?width=1200",
+            "https://assetcloud.dreeshomes.com/transform/4a6be978-5d1c-4bce-9d7d-f0b6369a91fd/Lorenzo-III-D_TXD-jpg",
+            "https://dechellishomes.com.au/wp-content/uploads/2019/05/lorenzo-hd-ground-floor.png",
+            "https://prestigehomesrealty.com.ph/wp-content/uploads/2025/03/ground-floor-norwood.jpg",
+            "https://nhs-dynamic-secure.akamaized.net/Images/Homes/Drees/92943230-250418.jpg?maxwidth=300&maxheight=200&format=jpg&progressive=true",
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__CRESTMORE2__FLOORPLAN__MAIN.png",
+            "https://resources.envisionoptions.com/PresaleWelcomePage/4000947/images/2.jpg",
+            "https://resources.envisionoptions.com/PresaleWelcomePage/4000827/images/10.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/interactive/new-homes-dallas-ft-worth/viridian/viridian-elements/lorenzo-iii-floorplan",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans in Raleigh - Durham, NC",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/m/1c087a09c6d193b7/original/Dresden_0FLR1.svg",
+            "https://dhp.dreeshomes.com/cms/images/F7Kb5NVWKB28i6f0k4hEWt?scale=original",
+            "https://i.pinimg.com/originals/81/a0/a8/81a0a849c2ab50320d946a9f6873fa08.png",
+            "https://trailmarkliving.com/wp-content/uploads/2024/03/drees-miramar-floorplan-01.png",
+            "https://i.pinimg.com/originals/dc/c0/b9/dcc0b9984cb1477f870d284016775b73.png",
+            "https://nh.rdcpix.com/4c5fce7fd6a9a0f7c681a7ea6d3ef24cp-f3297055675s.svg",
+            "https://i.pinimg.com/originals/07/84/da/0784da3ddf0ad7acaacb484dd9293fd9.jpg",
+            "https://i.pinimg.com/736x/72/a2/eb/72a2eb45acf0d9cb434c903c2e0b6e27.jpg",
+            "https://i.pinimg.com/474x/30/0f/0f/300f0ff07569c74d095012bc595cb753.jpg",
+            "https://i.pinimg.com/200x150/2a/4d/1b/2a4d1be9e0f122809b294e152748dd10.jpg",
+            "https://assetcloud.dreeshomes.com/transform/28019c76-b694-4aac-aad1-9b1056d24373/Knoll_PrimarySuite_RALE"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-raleigh/floorplans/horizon-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Premier Custom Home Floor Plans in Austin",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/1df04ae8-e59b-49af-8aae-2e5a9f6ddbb1/Colinas2-TRV_FR2-jpg",
+            "https://plougonver.com/wp-content/uploads/2018/09/drees-home-plans-drees-homes-floor-plans-texas-drees-homes-in-austin-texas-of-drees-home-plans.jpg",
+            "https://i.pinimg.com/236x/16/e5/13/16e5134224c1c449b2c22cea9c086ebc.jpg",
+            "https://assetcloud.dreeshomes.com/transform/c2d3552e-6d3d-4e0d-8105-575dab1e736b/Thomas-A-jpg?scale=xl",
+            "https://i.pinimg.com/originals/2a/4d/46/2a4d463b25e9bce6c84276e145c2205c.png",
+            "https://dhp.dreeshomes.com/cms/images/BlJfSnAPKQfAsbkiSuv7-R/?width=1200",
+            "https://assetcloud.dreeshomes.com/transform/fe5fb2cc-529a-40fd-8301-6361f5cb0a92/Audrey-A-jpg",
+            "https://dhp.dreeshomes.com/cms/images/9PjGcGq-qmg8PAKx06H11U/?width=1200"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-austin/floorplans/maxwell-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Garrett Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://i.pinimg.com/200x150/50/95/c7/5095c7c2bff737c052d91c9d6d309909.jpg",
+            "https://garrettsignaturehomes.com/wp-content/uploads/2019/01/3474-Floorplan-2.png",
+            "https://www.odwyerhomes.com/wp-content/uploads/2019/03/Garrett_Garrett_First-floor-e1685045453532.jpg",
+            "https://www.midtowndesigns.com/assets/1/7/MainFCKEditorDimension/garrettfloor2.jpg",
+            "https://dreesbuilthomes.com/wp-content/uploads/2019/02/Galloway5bdrm2ndFLR.jpg",
+            "https://i1.au.reastatic.net/750x695-resize/071b3085a21a60f9be92892b3a8eeb7c3c6a39adcb2558d1739e3f1e5e251086/garrett-floor-plan-1.jpg",
+            "https://www.belvealconstruction.com/wp-content/uploads/2014-parade-home-floor-plan.jpg",
+            "https://www.tehaleh.com/media/itabgrgv/1.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/garrett-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans in Cincinnati & NKY",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/171a860c-b4cc-4c6a-8f40-22e34e50dd43/RPEL-0124-00_Crestwood-H_family1-tif?width=1200",
+            "https://dhp.dreeshomes.com/cms/images/3uUAlWI-qWJBpiIiji3eqb?width=1200",
+            "https://dhp.dreeshomes.com/cms/images/E3poG3zEaZfBDdkjBjlYoY/?width=1200",
+            "https://assetcloud.dreeshomes.com/transform/7583ec28-4811-4297-a48d-2a4bdce87b46/OWC-0002-00_Brennan-D_Lower-Level-01-tif?width=1200",
+            "https://www.canyonfallstx.com/media/6063990/cf_drees_oakley_580x1080a.jpg",
+            "https://dhp.dreeshomes.com/cms/images/AI4hWBybq2T8lFNNQuMspC/?width=1200",
+            "https://dhp.dreeshomes.com/cms/images/Fa_BNS07KsQ9xzSGSNC0Ri/?width=1200"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/vale-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Premier Custom Home Floor Plans in Cleveland",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/transform/d02538cd-222e-4604-8c87-5d7f7b4d1601/TCSS-0022-00_Hialeah-B_family2-tif",
+            "https://ifloorplans.dreeshomes.com/iFloorPlans/javax.faces.resource/ilpImage.png.xhtml?ln=images",
+            "https://dhp.dreeshomes.com/cms/images/C092iEVt4-R9N8kM2yYU8-/?width=1200",
+            "https://dhp.dreeshomes.com/cms/images/1TqOdZmQaWsBDXZKfRrgPQ",
+            "https://assetcloud.dreeshomes.com/transform/97abbbab-6ea8-4f15-83c1-2164cb0cab13/FELD-0001-00_Champ-B_family4?width=1200",
+            "https://resources.envisionoptions.com/PresaleWelcomePage/4000829/images/CLE_5.jpg",
+            "https://assetcloud.dreeshomes.com/transform/e08e7535-bad6-45d2-a67f-45273a54a76a/ChesterH-SLK_BR2-tif"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cleveland/floorplans/champ-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Premier Custom Home Floor Plans in Dallas",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://www.dreeshomes.com/contentassets/eef11d61e62a4310b46586938b9f0798/lega-0011-e_lauren-ii-f_living04_drees-1.jpg?width=4800",
+            "https://nhs-dynamic-secure.akamaized.net/Images/Homes/Drees/62136839-240401.svg?maxwidth=300&maxheight=200&format=jpg&progressive=true",
+            "https://www.canyonfallstx.com/media/9672587/canyon-falls-drees-homes-parkhill-fp-1.jpg",
+            "https://i.pinimg.com/originals/2c/8c/0f/2c8c0fe347671a87d56c62bac8962c08.jpg",
+            "https://www.canyonfallstx.com/media/9654838/untitled-design-1.jpg",
+            "https://www.dreeshomes.com/contentassets/9b9c913d2aa64b95a5ae47b527c83be6/ctl-0001-e_castella-ii_family-room-04_drees.jpg?width=4800&quality=80"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-dallas-ft-worth/floorplans/corona-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Premier Custom Home Floor Plans in Houston",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://i.pinimg.com/originals/72/a2/eb/72a2eb45acf0d9cb434c903c2e0b6e27.png",
+            "https://i.pinimg.com/originals/94/00/14/940014ce19920f93d6402475a52c5741.jpg",
+            "https://i.pinimg.com/originals/73/b6/4c/73b64c37decfe4e8baa6a22c2afc3e81.jpg",
+            "https://i.pinimg.com/236x/db/b6/85/dbb685908c19deeb699ba0bcebfbc746.jpg",
+            "https://i.pinimg.com/originals/30/0f/0f/300f0ff07569c74d095012bc595cb753.jpg",
+            "https://paintedtreetx.com/wp-content/uploads/2023/11/Brayden-floorplan-1-1800x1392.png"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-houston/floorplans/fallon-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Horizon Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://i.pinimg.com/474x/88/cb/73/88cb731029fe74abe199c4de3f43271f.jpg",
+            "https://i.pinimg.com/236x/4b/83/eb/4b83eb904b4acd0a1315f46107d5701f.jpg",
+            "http://floorplanfriday.com/wp-content/uploads/2017/02/Dorchester-FP.jpg",
+            "https://holdennewhomes.files.wordpress.com/2019/02/img_5459.jpg?w=1428",
+            "https://floorplanfriday.com/wp-content/uploads/2016/06/Drees-Archer-floorplan-Mustang-Lakes.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/horizon-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans in Dallas/Ft. Worth, TX",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://assetcloud.dreeshomes.com/m/5d1be6071e880076/original/Brynlee-II_0FLR1-svg.svg",
+            "https://assetcloud.dreeshomes.com/m/5e4851cdc9e7d3cc/original/Davis_0FLR1-svg.svg",
+            "https://i2.wp.com/www.canyonfallstx.com/media/9635431/canyon-falls-drees-homes-plan-presley-floorplan.jpg",
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__DURBIN2__FLOORPLAN__MAIN.png"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-dallas-ft-worth/floorplans/sanford-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Stratton Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://i.pinimg.com/200x150/83/3f/b3/833fb3a454137ca4a315e3f39ed94e00.jpg",
+            "https://i.pinimg.com/736x/bd/5e/fb/bd5efb9d5fa580b8e8e8ae639b6f8b10.jpg",
+            "https://i2.wp.com/trailmarkliving.com/wp-content/uploads/2020/07/DREES__JAMESON__FLOORPLAN__2ndFLOOR.png",
+            "https://trailmarkliving.com/wp-content/uploads/2024/03/drees-grayton-ii-floorplan-02.png"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/stratton-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Quentin Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://dongardner.com/cdn/shop/files/Quentin-house-plan-932-first-floor-plan.webp?v=1708986664",
+            "https://monsterhomes.com.au/wp-content/uploads/2020/04/Floor-plan-1.jpg",
+            "https://medialibrarycf.entrata.com/18367/MLv3/4/22/2023/05/16/104752/6463b3b86ace99.69505477474.png",
+            "https://assetcloud.dreeshomes.com/transform/c3b2b14e-a76a-40b8-9647-3dd2dcf0c94a/HMD-0002-00_Quentin-F_bedroom2-tif"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/quentin-floorplan",
+          "url": ""
+        },
+        {
+          "name": "Bennett Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "http://bennettconst.com/wp-content/uploads/2015/01/Bennett-Chanterelle-Floorplan-75x50_c.jpg",
+            "https://s3.amazonaws.com/base-admin2/djkhomes.com/203000193461775_bennet-1st-floor.jpg",
+            "https://d2z3ixyvp0qk7k.cloudfront.net/builders/_assetsHbaGalleryFull/Drees_FloorPlan-2.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/bennett-floorplan",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans in Cleveland, OH",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://dhp.dreeshomes.com/cms/images/3JlyepEqq-79_KA7_MG7EG?scale=original",
+            "https://i.pinimg.com/236x/3d/0d/53/3d0d53d5cb73b6b8702a5b43446d1808.jpg",
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__JAMESON__FLOORPLAN__MAIN.png"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cleveland/floorplans/belleville-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Mckenzie Floorplan",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://i.pinimg.com/736x/3f/fe/41/3ffe4160a934ccce4742e6b9d24efedf.jpg",
+            "https://static.wixstatic.com/media/e4e8e5_7f66c659b3864613a93db7ef11424237.jpg/v1/fill/w_895,h_641,al_c,q_85,usm_0.66_1.00_0.01/e4e8e5_7f66c659b3864613a93db7ef11424237.jpg",
+            "https://i.pinimg.com/736x/66/0f/28/660f288b0fabbd9cf12560febd714423.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-cincinnati-northern-kentucky/floorplans/mckenzie-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Premier Custom Home Floor Plans in WDC",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://www.dreeshomes.com/contentassets/f7caba7f85a24170a095cc359af36a62/vcr-0001-00_rowan-l_primary-suite3_drees.jpg?width=4800",
+            "https://www.dreeshomes.com/contentassets/56f345788e9446d0a76945d899a69fdd/lhe-0049-00_buchanan_family3_drees.jpg?width=4800",
+            "https://i.pinimg.com/736x/c0/8c/b9/c08cb9d9c1e0a4b19c254a1fe7e87664.jpg"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-wdc/floorplans/ashton-floorplan/",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://dhp.dreeshomes.com/cms/images/8PgmUdGRK2sAQLTvfFkj95?scale=xl",
+            "https://assetcloud.dreeshomes.com/transform/7835b852-05bb-490b-9e30-9aa9af4d6313/FELD-0001-00_Champ-B_family2"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-indianapolis/build-on-your-lot/crestwood-floor-plan/",
+          "url": ""
+        },
+        {
+          "name": "Custom Home Floor Plans in Indianapolis, IN",
+          "beds": "",
+          "baths": "",
+          "sqft": "",
+          "image_url_list": [
+            "https://trailmarkliving.com/wp-content/uploads/2020/07/DREES__CHAPMAN__FLOORPLAN__MAIN.png",
+            "https://assetcloud.dreeshomes.com/transform/44bff998-9ca3-464f-8e80-592fd44d258f/TALR-0002-26_Burkhart-B_Exterior-01"
+          ],
+          "plan_url": "https://www.dreeshomes.com/new-homes-indianapolis/floorplans/shelburn-floorplan",
+          "url": ""
+        }
+      ]
+    },
+    "rank5": {
+      "block": "promotions",
+      "data": [
+        {
+          "headline": "Summer SALE - Rates As Low As 4.25% (6.334% APR) or 1% off Your Interest Rate When You Build",
+          "snippet": "Right now, qualified buyers could move into a new Drees home with a starting rate of 4.25% (6.334% APR) when financing with First Equity Mortgage. If building, save 1% off your interest rate.",
+          "url": "https://www.dreeshomes.com/new-homes-austin/promotions/seize-the-summer/",
+          "offer": "4.25% (6.334% APR) first year, or 1% off interest rate",
+          "category": "financing offer, mortgage rate buy-down",
+          "eligibility": "Firm, non-contingent purchase agreements for eligible, owner-occupied quick move-in homes accepted by Drees Custom Homes in the Austin area.",
+          "applies_to": "Austin area",
+          "end_date": "June 30, 2026",
+          "fine_print": "Advertised interest rate of 4.25% (6.334% APR) is valid only on firm, non-contingent purchase agreements for eligible, owner-occupied quick move-in homes accepted by Drees Custom Homes in the Austin area, between June 1-30, 2026.",
+          "image_urls": [
+            "https://assetcloud.dreeshomes.com/transform/c5013c54-40ef-4844-aadb-61ed341f88dc/Summer-Sale-2026-header?io=transform:fill,width:1400"
+          ],
+          "_last_seen_in_ai": "2026-06-22",
+          "_first_seen": "2026-06-22"
+        },
+        {
+          "headline": "Rates As Low As 4.25% (6.334% APR)!*",
+          "snippet": "That outdoor living space you’ve been dreaming of? It starts here. Build a new home or buy one ready now and take advantage of limited-time low interest rates.",
+          "url": "https://www.dreeshomes.com/new-homes-austin/promotions/seize-the-summer/",
+          "offer": "4.25% (6.334% APR)",
+          "category": "Financing offer",
+          "eligibility": "Build a new home or buy one ready now",
+          "applies_to": "Austin",
+          "end_date": "June 30, 2026",
+          "image_urls": [
+            "https://assetcloud.dreeshomes.com/transform/4b3651d1-6b1d-49d3-b34c-69e15ec030e1/summer-sale-promo-bg"
+          ],
+          "_last_seen_in_ai": "2026-06-17",
+          "_first_seen": "2026-06-17"
+        },
+        {
+          "headline": "Rates As Low As 4.25% (6.334% APR)!",
+          "snippet": "That outdoor living space you've been dreaming of? It starts here. Build a new home or buy one ready now and take advantage of limited-time low interest rates. Hurry, this promotion ends June 30, 2026.",
+          "url": "https://www.dreeshomes.com/new-homes-austin/",
+          "offer": "4.25% (6.334% APR)",
+          "category": "Financing offer / mortgage rate buy-down",
+          "eligibility": "New builds or ready now homes - Applicable communities / homes: Site-wide (Austin)",
+          "end_date": "June 30, 2026",
+          "fine_print": "N/A",
+          "_last_seen_in_ai": "2026-06-15",
+          "_first_seen": "2026-06-15",
+          "image_urls": []
+        },
+        {
+          "headline": "Save 1% off Your Interest Rate When You Build",
+          "snippet": "Right now, you may qualify to receive 1% off your interest rate when you contract to build with Drees Custom Homes and finance through First Equity Mortgage by June 30!",
+          "url": "https://www.dreeshomes.com/new-homes-austin/promotions/seize-the-summer/",
+          "offer": "1% off interest rate",
+          "category": "Mortgage rate buy-down",
+          "eligibility": "Build with Drees, finance through FEM - Applicable communities / homes: Site-wide (Austin) builds",
+          "end_date": "June 30, 2026",
+          "fine_print": "N/A",
+          "_last_seen_in_ai": "2026-06-15",
+          "_first_seen": "2026-06-15",
+          "image_urls": []
+        }
+      ]
+    },
+    "rank6": {
+      "block": "office_location",
+      "data": [
+        {
+          "name": "Drees Homes",
+          "address": "275 North Bend, Greenwood, IN 46142",
+          "phone": "(317) 893-5057",
+          "category": "Home Builder",
+          "latitude": 39.611446,
+          "longitude": -86.17614
+        },
+        {
+          "name": "Drees Homes at Serenity",
+          "address": "18 Daydream Crossing, Fuquay Varina, NC 27526",
+          "phone": "(919) 529-5752",
+          "category": "Home Builder",
+          "latitude": 35.545734,
+          "longitude": -78.82789
+        },
+        {
+          "name": "Drees Custom Homes - Austin Office and Design Center",
+          "address": "11305 4 Points Dr, Austin, TX 78726",
+          "phone": "(512) 241-7100",
+          "category": "Home Builder",
+          "latitude": 30.404514,
+          "longitude": -97.84937
+        },
+        {
+          "name": "Drees Custom Homes",
+          "address": "6225 North State Highway 161, Suite 150 Irving, TX 75038-2222",
+          "phone": "(972) 953-4500",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "Drees Custom Homes",
+          "address": "11125 Equity Drive, Suite 110 Houston, TX 77041",
+          "phone": "(281) 653-8850",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "Drees Custom Homes",
+          "address": "20734 Stone Oak Parkway Suite 103 San Antonio, TX 78258",
+          "phone": "(210) 969-4100",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "211 Grandview Drive Fort Mitchell, KY 41017",
+          "phone": "",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "Drees Custom Homes",
+          "address": "11305 Four Points Drive Building 1, Suite 150 Austin, TX 78759",
+          "phone": "",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "6860 West Snowville Road, Suite 105 Brecksville, OH 44141-3242",
+          "phone": "(440) 717-9670",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "900 East 96th Street, Suite 100 Indianapolis, IN 46240",
+          "phone": "(317) 347-7300",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "9452 Philips Highway, Suite 4 Jacksonville, FL 32256-1332",
+          "phone": "(904) 399-2501",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "1651 Westgate Circle Brentwood, TN 37027",
+          "phone": "(615) 371-9750",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "8521 Six Forks Road, Suite 500 Raleigh, NC 27615",
+          "phone": "(919) 844-9288",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        },
+        {
+          "name": "",
+          "address": "9400 Innovation Drive, Suite 200 Manassas, VA 20110",
+          "phone": "(703) 257-3434",
+          "category": "Home Builder",
+          "latitude": null,
+          "longitude": null
+        }
+      ]
+    },
+    "rank7": {
+      "block": "builder",
+      "data": [
+        {
+          "name": "Discover Your New Home",
+          "domain": "dreeshomes.com",
+          "website": "https://www.dreeshomes.com",
+          "tagline": "Why Choose Drees Your trusted custom home builder with nearly a century of experience",
+          "description": "",
+          "logo_url": ""
+        }
+      ]
+    }
+  }
+}

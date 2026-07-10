@@ -1,0 +1,41 @@
+{
+  "query": "Drees Homes",
+  "record": {
+    "destinationUrl": "https://www.dreeshomes.com/",
+    "name": "Drees Homes",
+    "normalizedUrl": "dreeshomes.com",
+    "snippets": [
+      {
+        "title": "Drees Homes Overview",
+        "text": "Drees Homes is a home builder offering new homes, communities, floor plans, design center information, promotions, and contact options.",
+        "destinationUrl": "https://www.dreeshomes.com/"
+      },
+      {
+        "title": "Austin Communities",
+        "text": "Browse Drees Homes communities and available homes in the Austin area.",
+        "destinationUrl": "https://www.dreeshomes.com/custom-homes/austin/"
+      }
+    ],
+    "facts": [
+      {
+        "name": "Home type",
+        "text": "New construction homes",
+        "destinationUrl": "https://www.dreeshomes.com/"
+      },
+      {
+        "name": "Services",
+        "text": "Communities, floor plans, design center, promotions",
+        "destinationUrl": "https://www.dreeshomes.com/"
+      }
+    ],
+    "images": [
+      {
+        "type": "community",
+        "url": "https://www.dreeshomes.com/globalassets/images/hero/drees-homes.jpg",
+        "title": "Drees Homes",
+        "description": "Home builder imagery",
+        "destinationUrl": "https://www.dreeshomes.com/"
+      }
+    ]
+  }
+}
